@@ -236,7 +236,10 @@ export default {
                 }
             } catch (error) {
                 console.error('Error fetching truyen:', error);
-                this.$toast.error('Lỗi khi tải dữ liệu truyện');
+                this.$toast.show('Lỗi khi tải dữ liệu truyện', {
+                    type: 'danger',
+                    position: 'top-right'
+                });
             } finally {
                 this.loading = false;
             }

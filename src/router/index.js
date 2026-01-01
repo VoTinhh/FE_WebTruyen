@@ -4,12 +4,12 @@ import checkLoginKhachHang from "./checkLoginKhachHang";
 const routes = [
   {
     path: '/',
-    component: () => import('../components/Client/homepage.vue'),
+    component: () => import('../components/Client/HomePage/homepage.vue'),
     meta: { layout: "client" }
   },
   {
     path: '/home',
-    component: () => import('../components/Client/homepage.vue'),
+    component: () => import('../components/Client/HomePage/homepage.vue'),
     meta: { layout: "client" }
   },
   {

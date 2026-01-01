@@ -43,6 +43,14 @@ export default {
     },
     mounted() {
         this.getDataTruyen();
+        // Check if there's a story ID from homepage
+        const storyId = this.$route.query.id;
+        if (storyId) {
+            this.truyen.id = storyId;
+            this.$nextTick(() => {
+                this.getDataChuong();
+            });
+        }
     },
     methods: {
         getDataTruyen() {
